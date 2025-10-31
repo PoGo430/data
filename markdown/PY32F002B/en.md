@@ -1,7 +1,7 @@
 ## Datasheet
 | File name | Update time | Size | Download address |
 | :----: | :----: | :----: | :----: |
-| PY32F002B datasheet EN_V0.3.pdf | 2024-06-22 23:50:20 | 2.3 M | <https://download.py32.org/Datasheet/en/PY32F002B%20datasheet%20EN_V0.3.pdf> |
+| PY32F002B datasheet EN_V0.3.pdf | 2024-06-22 23:50:20 | 2.3 M | <https://download.py32.org/Datasheet&Reference%20manual/PY32F002B%20datasheet%20EN_V0.3.pdf> |
 ## ReferenceManual
 | File name | Update time | Size | Download address |
 | :----: | :----: | :----: | :----: |
